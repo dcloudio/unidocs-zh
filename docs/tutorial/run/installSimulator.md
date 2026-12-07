@@ -59,12 +59,12 @@ uni实人认证是DCloud与合作伙伴共同推出的金融级实人认证服�
 
 
 ### 运行App到iOS26模拟器，应用安装失败@ios-app-install-failed
-由于部分模块使用的 三方SDK 仅提供 x86_64（Intel）架构的iOS模拟器库，在 Apple Silicon（M 系列芯片）Mac 上开发时，必须开启并安装支持 Rosetta（Universal）架构的 iOS 模拟器。  
+由于部分模块使用的 三方SDK 仅提供 x86_64（Intel）架构的iOS模拟器库，在 Apple Silicon（M 系列芯片）Mac 上开发时，使用仅包含 x86_64 架构的标准基座会出现架构不匹配，需要开启并安装支持 Rosetta（Universal）架构的 iOS 模拟器。
 
 在 `M系列芯片` 的MAC上，XCode26 及后续版本默认下载 iOS 模拟器不再包含 Rosetta，在 HBuilderX 中运行 App 到iOS26模拟器时可能会出现应用安装失败的问题：
 
 - 表现：模拟器被拉起，但是应用安装失败，系统弹窗提示：‘HBuilder’需要更新，此App需要开发者更新以在此iOS版本上运行。
-- 原因：自xcode26 和 iOS26起，xcode默认下载的模拟器包是 `arm64Only` 版本的，也就是仅支持arm64架构的应用，而 uni-app 及 uni-app x 中的标准基座模拟器安装包 `仅支持 x86_64 架构`，架构不匹配导致安装失败。
+- 原因：自xcode26 和 iOS26起，xcode默认下载的模拟器包是 `arm64Only` 版本的，也就是仅支持arm64架构的应用，而 uni-app 项目以及 HBuilderX 5.26 及以下版本的 uni-app x 项目使用的标准基座模拟器安装包仅支持 x86_64 架构，架构不匹配导致安装失败。
 
 包括以下解决方案：
 - 安装支持 Rosetta 架构的 iOS 模拟器

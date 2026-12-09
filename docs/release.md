@@ -1,3 +1,14 @@
+#### 5.39.2026120809
+* 【uni-app x】
+  + Android平台 蒸汽模式 修复 API uni.chooseImage 同意相册权限时，选择图片界面可能为空 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=35611)
+  + Android平台 蒸汽模式 修复 CSS box-shadow 应用切换到后台再打开导致阴影消失 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=35525)
+  + iOS平台 修复 发行 DCloudUTSFoundation 和 DCloudExtAPI 框架的隐私清单文件 `PrivacyInfo.xcprivacy` 包含无效字段 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=35644)
+* 【uni-app】
+  + App平台 修复 含defineExpose的组件内使用createSelectorQuery并使用in方法时会报错 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=35614)
+* 【App插件(含5+App和uni-app的App端)】
+  + Android平台 修复 5.33版本引发的 高德定位无法返回地址信息的Bug [详情](https://ask.dcloud.net.cn/question/222105)
+  + iOS平台 修复 发行 DCloudUTSFoundation 和 DCloudExtAPI 框架的隐私清单文件 `PrivacyInfo.xcprivacy` 包含无效字段
+
 #### 5.38.2026113003
 * 【HBuilder V】
   + 新增 HBuilder V 基于 vscode 内核二开的新一代IDE，更好的支持uni-app x蒸汽跨端开发 [文档](https://doc.dcloud.net.cn/hbuilderv/)

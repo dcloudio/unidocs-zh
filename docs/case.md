@@ -184,6 +184,8 @@ DCloud有**900万**开发者，[uni统计](https://tongji.dcloud.net.cn/)手机�
 
 **车工计算：** 数控车工计算编程方便 快捷 准确，鸿蒙应用市场搜索“车工计算”，[详情](https://appgallery.huawei.com/app/detail?id=com.skcjs.wqwhm)
 
+**成都日报锦观：** 成都日报官方新闻客户端，鸿蒙应用市场搜索“成都日报锦观”，[详情](https://appgallery.huawei.com/app/detail?id=com.jg.app.prod)
+
 **哈尔滨城市通：** 哈尔滨城市通是一款出行软件，鸿蒙应用市场搜索“哈尔滨城市通”，[详情](https://appgallery.huawei.com/app/detail?id=com.bm.nfccitycard.hm)
 
 **小见：** 安心的定位服务让生活从此安心，鸿蒙应用市场搜索“小见”，[详情](https://appgallery.huawei.com/app/detail?id=com.xcloudtech.hmxiaojian)

@@ -176,6 +176,46 @@ DCloud有**900万**开发者，[uni统计](https://tongji.dcloud.net.cn/)手机�
 
 **地调安全：** 一款服务于野外地质调查安全保障工作的APP，鸿蒙应用市场搜索“地调安全”，[详情](https://appgallery.huawei.com/app/detail?id=com.cgssafety.ohapp)
 
+**舌尖安全网：** 关注舌尖安全，共创健康生活，鸿蒙应用市场搜索“舌尖安全网”，[详情](https://appgallery.huawei.com/app/detail?id=com.zztlhy.hos.mclz.safe)
+
+**豫食考核：** 豫食考核是一个为餐饮从业人员提供食，鸿蒙应用市场搜索“豫食考核”，[详情](https://appgallery.huawei.com/app/detail?id=com.liktian.hos.Cykh)
+
+**超级简历：** 专业简历制作求职招聘简历制作APP，鸿蒙应用市场搜索“超级简历”，[详情](https://appgallery.huawei.com/app/detail?id=com.hmy.wondercv)
+
+**车工计算：** 数控车工计算编程方便 快捷 准确，鸿蒙应用市场搜索“车工计算”，[详情](https://appgallery.huawei.com/app/detail?id=com.skcjs.wqwhm)
+
+**哈尔滨城市通：** 哈尔滨城市通是一款出行软件，鸿蒙应用市场搜索“哈尔滨城市通”，[详情](https://appgallery.huawei.com/app/detail?id=com.bm.nfccitycard.hm)
+
+**小见：** 安心的定位服务让生活从此安心，鸿蒙应用市场搜索“小见”，[详情](https://appgallery.huawei.com/app/detail?id=com.xcloudtech.hmxiaojian)
+
+**象棋微学堂：** 世界冠军、象棋大师、金牌教练教你下，鸿蒙应用市场搜索“象棋微学堂”，[详情](https://appgallery.huawei.com/app/detail?id=com.chinaxueyun.xqwxt)
+
+**幼教云：** 智慧幼教云，关爱幼儿每一天！ 鸿蒙应用市场搜索“幼教云”，[详情](https://appgallery.huawei.com/app/detail?id=com.lzlz.yjyhm)
+
+**甘肃党建：** 甘肃省内的综合党建信息化平台，鸿蒙应用市场搜索“甘肃党建”，[详情](https://appgallery.huawei.com/app/detail?id=cn.gov.gsdj.app.hmos)
+
+**江西机关事务：** 提供更智慧更快捷更贴心的服务保障，鸿蒙应用市场搜索“江西机关事务”，[详情](https://appgallery.huawei.com/app/detail?id=unihm.jxzhjg.gov)
+
+**北大法宝：** 让法律更智能，鸿蒙应用市场搜索“北大法宝”，[详情](https://appgallery.huawei.com/app/detail?id=com.pkulaw.fabao)
+
+**掌上同济员工版：** 掌上同济员工版，鸿蒙应用市场搜索“掌上同济员工版”，[详情](https://appgallery.huawei.com/app/detail?id=cn.com.dlong.tjappdoctor.hm)
+
+**宏科随行宽带：** 让WiFi随处可用，鸿蒙应用市场搜索“宏科随行宽带”，[详情](https://appgallery.huawei.com/app/detail?id=com.evdob.hmapp)
+
+**AI视频成片：** AI创意短片·卖货视频·AI漫剧，鸿蒙应用市场搜索“AI视频成片”，[详情](https://appgallery.huawei.com/app/detail?id=com.shengma.videoharm)
+
+**上学吧：** 成人搜题刷题考试神器，鸿蒙应用市场搜索“上学吧”，[详情](https://appgallery.huawei.com/app/detail?id=com.shangxueba.open.sxbhm)
+
+**华泽微福：** 职工福利一站式购物平台，鸿蒙应用市场搜索“华泽微福”，[详情](https://appgallery.huawei.com/app/detail?id=com.hzwf.hongmeng)
+
+**昆铁+：** 世界那么大，我用“昆铁+”，鸿蒙应用市场搜索“昆铁+”，[详情](https://appgallery.huawei.com/app/detail?id=cn.kunming.railway.krplus.hm)
+
+**航天智慧家园：** 助力企业效能提升，致力客户专注工作，鸿蒙应用市场搜索“航天智慧家园”，[详情](https://appgallery.huawei.com/app/detail?id=com.htzhjy.hm.ht)（
+
+**团生活：** 团品质，团实惠，团快乐，鸿蒙应用市场搜索“团生活”，[详情](https://appgallery.huawei.com/app/detail?id=com.htzhjy.hm.tuan)
+
+**掌上同济：** 华中科技大学同济医学院附属同济医院，鸿蒙应用市场搜索“掌上同济”，[详情](https://appgallery.huawei.com/app/detail?id=cn.com.dlong.tjapp.hm)
+
 **数字减灾：** 一个连接政府、企业与公众的资源协调与信息交互机制，覆盖灾前中后，协调资源信息的工作平台，鸿蒙应用市场搜索“数字减灾”，[详情](https://appgallery.huawei.com/app/detail?id=com.szfzjz.cn.hm)
 
 **川工之家：** 由四川省总工会打造的集思想引领、业务办理、普惠服务、工会活动等于一体的网上职工服务平台，鸿蒙应用市场搜索“川工之家”，[详情](https://appgallery.huawei.com/app/detail?id=com.hmg316522678.jnh)

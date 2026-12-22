@@ -104,6 +104,8 @@ DCloud是微信官方核准的广告代运营服务商，代运营是微信给�
    然后在手机端按流程提示完成授权：
    ![](https://web-ext-storage.dcloud.net.cn/doc/ad/wx_agency/mobile.png)
 ::: warning FAQ
+- **Q：微信小游戏可以开通微信代运营吗？**
+- A：微信代运营仅支持微信小程序。微信小游戏无法开通微信代运营。
 - **Q：微信小程序绑定的管理员在哪查看？**
 - A：登录[微信公众平台](https://mp.weixin.qq.com/)，点击左侧导航栏 **成员管理** 查看管理员账户
 - ![](https://web-ext-storage.dcloud.net.cn/doc/ad/wx_agency/mp_admin.png)

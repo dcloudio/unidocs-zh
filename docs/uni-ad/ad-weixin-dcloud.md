@@ -1,7 +1,7 @@
 ## uni-ad微信小程序广告
 ### 简介
 
-uni-ad的微信小程序广告目前支持uni-app，以及原生开发的小程序进行变现。广告形式有：Banner，视频广告，插屏，激励视频，格子广告，互动红包（仅支持企业用户）。
+uni-ad的微信小程序广告目前支持uni-app，以及原生开发的小程序进行变现。广告形式有：Banner，视频广告，插屏，激励视频，格子广告。
 各广告形式的代码开发文档如下：
 
 封面广告(开屏广告) **该类型广告开发者可以在微信流量主后台自行开通或联系运营开启**
@@ -39,18 +39,20 @@ uni-ad微信小程序广告的优势在于：
 如果你的小程序是uni-app开发，请选择“uni-app应用”。如果是原生小程序开发，请选择“原生应用”。输入小程序的实际名称，点击“创建应用”
 ![](https://web-ext-storage.dcloud.net.cn/doc/ad/wx_dcloud/create_app.png)
 
-### 开通广告
-创建好后，在列表中选择一个小程序应用，点击最后的按钮“应用详情”
-![](https://web-ext-storage.dcloud.net.cn/doc/ad/wx_dcloud/open_ad.png)
 
+### 开通流程 @agency
+1. 登录[uni-ad](https://uniad.dcloud.net.cn/)，点击左侧导航栏 **广告设置->点击应用进入应用详情->点击微信小程序广告->点击授权微信小程序流量主代运营**
+   ![](https://web-ext-storage.dcloud.net.cn/doc/ad/wx_agency/weixin_ad_apply.png)
+   确认微信appid及名称并勾选后点击下一步
+   ![](https://web-ext-storage.dcloud.net.cn/doc/ad/wx_agency/step.png)
+2. 使用微信小程序appid绑定的管理员个人微信号进行扫码授权
+   ![](https://web-ext-storage.dcloud.net.cn/doc/ad/wx_agency/qrcode_agree.png)
+   然后在手机端按流程提示完成授权：
+   ![](https://web-ext-storage.dcloud.net.cn/doc/ad/wx_agency/mobile.png)
 
-打开页面后，进入到微信小程序广告Tab页面，点击“申请微信小程序广告”
-![](https://web-ext-storage.dcloud.net.cn/doc/ad/wx_dcloud/open_wx_ad.png)
-
-输入微信小程序APPID、微信小程序名称，最后点击“确认开通”。
-
-![](https://web-ext-storage.dcloud.net.cn/doc/ad/wx_dcloud/dcloud_wx_open.png)
-
+### 广告位说明
+- 开发者在开通uni-ad微信小程序广告授权uni-ad流量主代运营后，uni-ad会自动创建6个小程序广告位，列表如下:
+  ![](https://web-ext-storage.dcloud.net.cn/doc/ad/wx_agency/applet_adp_list.png)
 
 
 ### 广告代码集成 @code
@@ -76,33 +78,12 @@ uni-ad微信小程序广告的优势在于：
 	![](https://web-ext-storage.dcloud.net.cn/doc/ad/wx_dcloud/add_plugin.png)
 2. 开发者通过`HBuilder X 4.82+ (Alpha版本)` 重新发布微信小程序
 
+
 ### 广告报表查看
 微信小程序广告的数据报表请登录uni-ad后台，左侧菜单栏的【数据收益】进行查看，微信小程序广告数据放在小程序广告数据Tab页面，可单独查看。
 ![](https://web-ext-storage.dcloud.net.cn/doc/ad/wx_dcloud/adp_income.png)
 ![](https://web-ext-storage.dcloud.net.cn/doc/ad/wx_dcloud/day_income.png)
 
-## uni-ad微信小程序流量主代运营广告
-
-### 简介
-
-DCloud是微信官方核准的广告代运营服务商，代运营是微信给开发者和服务商之间搭建的合作方案。
-
-开发者可以通过代运营的方式将微信小程序流量主广告的变现委托给uni-ad。这样uni-ad可以聚合微信流量主及uni-ad的其他广告源，进行综合比价，给予开发者更高的变现收益。
-
-同时uni-ad还会提供模板、激励视频防刷等易用性、安全性方面的增值服务，帮助开发者更好的做变现。
-
-如果您之前未开通微信流量主，通过本流程授权代运营后，uni-ad也会帮您开通微信流量主，然后和uni-ad的其他广告进行整体聚合比价。
-
-
-### 开通流程 @agency
-1. 登录[uni-ad](https://uniad.dcloud.net.cn/)，点击左侧导航栏 **广告设置->点击应用进入应用详情->点击微信小程序广告->点击授权微信小程序流量主代运营**
-   ![](https://web-ext-storage.dcloud.net.cn/doc/ad/wx_agency/apply.png)
-   确认微信appid及名称并勾选后点击下一步
-   ![](https://web-ext-storage.dcloud.net.cn/doc/ad/wx_agency/step.png)
-2. 使用微信小程序appid绑定的管理员个人微信号进行扫码授权
-   ![](https://web-ext-storage.dcloud.net.cn/doc/ad/wx_agency/qrcode_agree.png)
-   然后在手机端按流程提示完成授权：
-   ![](https://web-ext-storage.dcloud.net.cn/doc/ad/wx_agency/mobile.png)
 ::: warning FAQ
 - **Q：微信小游戏可以开通微信代运营吗？**
 - A：微信代运营仅支持微信小程序。微信小游戏无法开通微信代运营。
@@ -113,8 +94,6 @@ DCloud是微信官方核准的广告代运营服务商，代运营是微信给�
 - A：授权代运营后，微信流量主的广告收益，由DCloud给开发者结算，在[uni-ad](https://uniad.dcloud.net.cn/)后台查看。结算相关问题[点击查看](https://uniapp.dcloud.net.cn/uni-ad/faq/payment-faq.html)
 - **Q：授权后是否可以再取消代运营**
 - A：开发者可以随时取消代运营（小程序管理员微信在手机端自助操作，无需DCloud审核）。uni-ad的核心是为开发者创造更高收益、更方便和安全的变现，如果开发者没有达到期待，可以随时取消代运营。但取消前建议和DCloud商务沟通，查验不满意的原因，因为正常情况下uni-ad会更有优势。
-- **Q：数据查看**
-- A：授权代运营后，收益数据在[uni-ad](https://uniad.dcloud.net.cn/)后台查看。
 - **Q：小程序已达到100个独立访问用户UV，为什么还是没有自动开启流量主？**
 - A：当满足以下任一条件，授权通过的小程序会自动开启流量主：
     - **条件一**
@@ -127,16 +106,6 @@ DCloud是微信官方核准的广告代运营服务商，代运营是微信给�
             - 历史不存在流量主违规记录
 
 :::
-
-3. 代运营授权完成后uni-ad系统会自动检测该小程序是否已开通微信流量主广告。如未开通且符合条件，uni-ad会自动开通微信流量主广告，如果检测不通过，uni-ad会提示错误原因。
-
-4. 开发者通过`HBuilder X 4.82+ (Alpha版本)` 重新发布微信小程序
-
-### 广告位说明
-- 开发者在开通uni-ad微信小程序广告时，uni-ad已经会自动创建6个小程序广告位，列表如下:
-  ![](https://web-ext-storage.dcloud.net.cn/doc/ad/wx_agency/applet_adp_list.png)
-
-然后授权uni-ad流量主代运营后，uni-ad会针对以上广告位创建流量主广告位，名称为：`uni-ad-[广告位名称]`，开发者如已使用以上广告位adpid，则不需要修改对应代码，重新发布小程序即可。
 
 如遇到任何问题请联系uni-ad运营或邮件<a href="mailto:uniad@dcloud.io">uniad@dcloud.io</a>解决，谢谢。
 

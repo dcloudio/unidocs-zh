@@ -6,7 +6,7 @@
 
 > 使用 gradle 脚本编译  
 
-### HBuilderX5.09及以上版本升级云端打包环境
+### HBuilder 5.09及以上版本升级云端打包环境
 - Android 编译 SDK（compileSdk）： 36  
 - Android 构建工具（buildToolsVersion）：35.0.0  
 - Gradle：8.14.3  
@@ -14,7 +14,7 @@
 - Kotlin Android 插件（org.jetbrains.kotlin:kotlin-gradle-plugin）：2.2.0  
 - JDK：17 （[Amazon corretto 17.0.12.7.1](https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/what-is-corretto-17.html)）  
 
-### HBuilderX4.81及以上版本升级云端打包环境
+### HBuilder 4.81及以上版本升级云端打包环境
 - Android 编译 SDK（compileSdk）： 35  
 - Android 构建工具（buildToolsVersion）：35.0.0  
 - Gradle：8.14.3  
@@ -22,7 +22,7 @@
 - Kotlin Android 插件（org.jetbrains.kotlin:kotlin-gradle-plugin）：2.2.0  
 - JDK：17 （[Amazon corretto 17.0.12.7.1](https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/what-is-corretto-17.html)）  
 
-### HBuilderX4.41及以上版本升级云端打包环境
+### HBuilder 4.41及以上版本升级云端打包环境
 - Android 编译 SDK（compileSdk）： 35  
 - Android 构建工具（buildToolsVersion）：35.0.0  
 - Gradle：8.11.1  
@@ -30,7 +30,7 @@
 - Kotlin Android 插件（org.jetbrains.kotlin:kotlin-gradle-plugin）：1.8.10  
 - JDK：17 （[Amazon corretto 17.0.12.7.1](https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/what-is-corretto-17.html)）  
 
-### HBuilder4.25及以上版本云端打包环境（不推荐使用）
+### HBuilder 4.25及以上版本云端打包环境（不推荐使用）
 - Android 编译 SDK（compileSdk）： 34  
 - Android 构建工具（buildToolsVersion）：34.0.0  
 - Gradle：8.5  
@@ -44,22 +44,28 @@
 
 ## iOS平台云端打包环境  
 
-> 使用 XCode 的 xcodebuild 命令编译  
+> 使用 Xcode 的 xcodebuild 命令编译  
 
-- **从2026年8月30号开始HBuilderX5.14及以上alpha版本云端打包环境已升级为XCode26.6**  
-- **从2026年9月19号开始HBuilderX4.75及以上release版本云端部分打包机环境升级为XCode26.6**
+- **从2026年8月30号开始HBuilder 5.14及以上alpha版本云端打包环境已升级为Xcode26.6**  
+- **从2026年9月19号开始HBuilder 4.75及以上release版本云端部分打包机环境升级为Xcode26.6**
 
 
 ### 正式版云端打包环境
-- XCode: 26.6  
+- Xcode: 26.6  
 - iOS SDK: 26.5  
 - pod仓库：https://mirrors.tuna.tsinghua.edu.cn/git/CocoaPods/Specs.git  
 
-**更新XCode26.6后最低支持iOS15系统**
+**更新Xcode26.6后最低支持iOS15系统**
 
 ### Alpha版云端打包环境
-- XCode: 26.6  
+**HBuilder 5.41及以上版本云端打包机环境升级为Xcode27.2**
+- Xcode: 27.2  
+- iOS SDK: 27.2  
+- pod仓库：https://mirrors.tuna.tsinghua.edu.cn/git/CocoaPods/Specs.git  
+
+**HBuilder 5.38及以下版本云端打包机环境升级为Xcode26.6**
+- Xcode: 26.6  
 - iOS SDK: 26.5  
 - pod仓库：https://mirrors.tuna.tsinghua.edu.cn/git/CocoaPods/Specs.git  
 
-**更新XCode26.6后最低支持iOS15系统**
+**更新Xcode26.6后最低支持iOS15系统**

@@ -1,3 +1,30 @@
+#### 5.42.2026123009-alpha
+* 【uni-app x】
+  + Web平台 VDOM模式 修复 组件 swiper 父容器设置 visibility 为 hidden 子元素没有隐藏 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=36668)
+  + Web平台 蒸汽模式、App平台 蒸汽模式 新增 组件 picker 优化默认样式、禁用态及弹出层布局 [文档](https://doc.dcloud.net.cn/uni-app-x/component/picker.html) <https://issues.dcloud.net.cn/pages/issues/detail?id=36650>
+  + Web平台 蒸汽模式 修复 5.41版本引发的 组件 editor 发行后内置 CSS 样式丢失，导致编辑器显示异常 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=36817)
+  + App平台 蒸汽模式 修复 组件 waterflow 外层容器 display 从 none 更新为 flex 后滚动会导致 flow-item 互相重叠、被裁、整格空白 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=36521)
+  + App平台 蒸汽模式 修复 CSS animation 动画播放完成后重置不复位，且会污染后续动画 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=36525)
+  + App平台 蒸汽模式 修复 CSS animation 关键帧动画反复执行可能出现闪白 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=36687)
+  + Android平台 蒸汽模式 修复 5.41版本引发的 组件 text 包含文本组件的页面退出后偶发内存泄漏 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=36695)
+  + Android平台 蒸汽模式 修复 5.41版本引发的 组件 input 、textarea 设置为自动获取焦点时，打开页面无法调整到可视区域 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=36647)
+  + Android平台 蒸汽模式 修复 5.41版本引发的 组件 list-view 频繁更新列表项时概率出现崩溃 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=36815)
+  + Android平台 蒸汽模式 修复 5.38版本引发的 组件 input dialogPage 中 input 获取焦点后可能被软键盘遮挡 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=36766)
+  + Android平台 蒸汽模式 修复 组件 scroll-view 设置外阴影后内容刚好填满视口时误判为可滚动 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=36580)
+  + Android平台 蒸汽模式 修复 组件 input 、textarea 设置 confirm-hold 为 true 后点击软键盘的`确认`按钮仍然收起软键盘 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=36649)
+  + Android平台 蒸汽模式 修复 组件 text 子 text 通过 class 设置 background-color 样式不生效 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=36705)
+  + Android平台 蒸汽模式 修复 组件 video 全屏子组件触摸事件可能不触发 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=36706)
+  + Android平台 蒸汽模式 修复 API locationChange 部分设备使用`系统定位`在特定条件（如室内）位置变化或错误回调都不触发 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=36610)
+  + Android平台 蒸汽模式 修复 5.41版本引发的 CSS color 连续更新导致布局渲染延迟 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=36616)
+  + Android平台 蒸汽模式 修复 5.41版本引发的 CSS transform 动画渲染丢帧 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=36619)
+  + Android平台 蒸汽模式 修复 发行 uvue页面使用的原生 Activity 的 android:configChanges 属性未配置 navigation [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=36472)
+  + iOS平台 修复 组件 ad 贴片广告 部分渠道显示异常 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=36677)
+  + iOS平台 蒸汽模式 修复 API splashAd 开屏广告偶现展示异常 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=36639)
+  + iOS平台 蒸汽模式 修复 5.41版本引发的 iOS 26 及以上系统在部分旧款刘海屏设备原生导航栏返回按钮位置偏右 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=36651)
+  + 鸿蒙平台 蒸汽模式 修复 运行调试 热更新时异步UTS插件回调可能会抛出错误 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=36605)
+* 【uts插件】
+  + 鸿蒙平台 蒸汽模式 修复 JSVM 运行时下 UTS 插件导出类的静态方法不可被页面脚本调用 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=36603)
+
 #### 5.41.2026122701-alpha
 * 【uni-app x】
   + 【重要】新增 Web 平台支持蒸汽模式 [文档](https://doc.dcloud.net.cn/uni-app-x/web/#vapor) <https://issues.dcloud.net.cn/pages/issues/detail?id=32909>
